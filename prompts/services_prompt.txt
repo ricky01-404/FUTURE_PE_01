@@ -1,0 +1,15 @@
+Generate services page content for a premium salon in Bangalore.
+
+Include:
+- Haircuts
+- Hair coloring
+- Facials
+- Bridal makeup
+
+For each service include:
+- short description
+- customer benefits
+- why choose this salon
+
+Tone:
+Friendly and premium.
